@@ -74,7 +74,7 @@ Untuk menggunakan Baileys versi Revanhdyh, silakan ganti konfigurasi
 ``` json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:revanhdyh/bail",
+    "@whiskeysockets/baileys": "github:revanhdyh/baileys",
     "jimp": "^1.6.1"
   }
 }
