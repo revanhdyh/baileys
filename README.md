@@ -516,15 +516,6 @@ Issues pada repositori GitHub.
 
 ------------------------------------------------------------------------
 
-# Lisensi
-
-Proyek ini menggunakan lisensi **MIT**.
-
-Silakan membaca berkas [LICENSE](LICENSE) untuk mengetahui ketentuan
-penggunaan, distribusi, dan hak cipta yang berlaku.
-
-------------------------------------------------------------------------
-
 # Disclaimer
 
 Proyek ini bukan produk resmi WhatsApp dan tidak memiliki hubungan
